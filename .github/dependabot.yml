@@ -1,0 +1,23 @@
+# .github/dependabot.yml
+# Dependabot configuration for automatic dependency updates
+
+version: 2
+updates:
+  # Python updates (pyproject.toml)
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Automatically opens PRs when new versions are available
+    open-pull-requests-limit: 5
+    # Automatic reviewers (optional)
+    reviewers:
+      - "your-username"
+    # Labels to identify Dependabot PRs
+    labels:
+      - "dependencies"
+      - "automated"
+    # Ignore major updates (optional, remove if you want all updates)
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
