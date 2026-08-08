@@ -3,14 +3,14 @@ requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "artifact-sync"
+name = "verio"
 version = "0.1.0"
-description = "Camada verificável de distribuição e sincronização de artefatos para Web3"
+description = "Verifiable distribution and synchronization layer for Web3 artifacts"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.11"
 authors = [
-  {name = "Seu Nome", email = "seuemail@exemplo.com"}
+  {name = "Your Name", email = "your-email@example.com"}
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -40,7 +40,7 @@ dev = [
 ]
 
 [project.scripts]
-artifact-sync = "project.cli:main"
+verio = "project.cli:main"
 
 [tool.mypy]
 python_version = "3.11"
